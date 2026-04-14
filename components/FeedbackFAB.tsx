@@ -98,7 +98,7 @@ export function FeedbackFAB() {
           width: '2rem',
           height: '2rem',
           borderRadius: '50%',
-          background: 'var(--color-accent)',
+          background: '#fff',
           color: '#fff',
           border: 'none',
           cursor: 'pointer',
@@ -106,14 +106,14 @@ export function FeedbackFAB() {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          boxShadow: '0 4px 16px rgba(204,18,18,0.35)',
+          boxShadow: '0 4px 16px rgba(0,0,0,0.15)',
           zIndex: 50,
           transition: 'background 0.15s, transform 0.15s',
         }}
-        onMouseEnter={e => (e.currentTarget.style.background = 'var(--color-accent-hover)')}
-        onMouseLeave={e => (e.currentTarget.style.background = 'var(--color-accent)')}
+        onMouseEnter={e => (e.currentTarget.style.background = '#f0f0f0')}
+        onMouseLeave={e => (e.currentTarget.style.background = '#fff')}
       >
-        ❤️
+        <Image src="/WhatsApp.svg" alt="WhatsApp" width={20} height={20} />
       </button>
     </>
   )
